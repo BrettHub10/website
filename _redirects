@@ -18,8 +18,8 @@
 # Old section pages
 /work                   /portfolio/                                     301
 /brand                  /portfolio/                                     301
-/art                    /portfolio/                                     301
-/copy-of-art            /portfolio/                                     301
+/art                    /artwork/                                       301
+/copy-of-art            /artwork/                                       301
 /services               /brand-systems/                                 301
 /commissions            /about/                                         301
 /about-us               /about/                                         301
@@ -28,6 +28,6 @@
 /feed                   /writing/                                       301
 
 # Old art shop
-/category/*             /portfolio/                                     301
-/product-page/*         /portfolio/                                     301
+/category/*             /artwork/                                       301
+/product-page/*         /artwork/                                       301
 /checkout-page          /                                               301
