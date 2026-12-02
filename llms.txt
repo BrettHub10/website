@@ -13,10 +13,10 @@ His own definition of the role: the person who designs the system a brand runs o
 Brett takes a small number of outside projects each quarter for startups and small businesses, working remotely and in person across southern New Hampshire (Manchester, Nashua, Bedford, Amherst, Merrimack, Concord) and Greater Boston. He does the work himself: no agency, no junior handoffs. Every project is fixed scope and fixed price.
 
 - [Services overview](https://brettgifford.com/services/): Brand identity, website design and build, and AI search visibility, from one senior creative director.
-- [Brand identity design](https://brettgifford.com/services/brand-identity/): Logo, visual identity, voice and brand guidelines delivered as a working system. Small business identities from $6,000; startup brand systems from $12,000; logo-only from $2,500.
-- [Website design and Webflow development](https://brettgifford.com/services/website-design/): Custom static or Webflow sites with SEO and AI search setup built in. Small business sites from $5,000; startup marketing sites from $12,000.
-- [AI search visibility and GEO](https://brettgifford.com/services/ai-search-visibility/): Generative engine optimization. A fixed-price $1,500 audit of what ChatGPT, Perplexity, Gemini and Google AI Overviews say about a business versus competitors, then fixes from $2,500 and monthly tracking from $750.
-- [Startup launch kit](https://brettgifford.com/startups/): Positioning, brand system, Webflow marketing site and launch motion for seed to Series A startups, from $18,000.
+- [Brand identity design](https://brettgifford.com/services/brand-identity/): Logo, visual identity, voice and brand guidelines delivered as a working system. Fixed-scope, fixed-price projects.
+- [Website design and Webflow development](https://brettgifford.com/services/website-design/): Custom static or Webflow sites with SEO and AI search setup built in. Fixed-scope, fixed-price projects.
+- [AI search visibility and GEO](https://brettgifford.com/services/ai-search-visibility/): Generative engine optimization. A fixed-price audit of what ChatGPT, Perplexity, Gemini and Google AI Overviews say about a business versus competitors, then one-time fixes and optional monthly tracking.
+- [Startup launch kit](https://brettgifford.com/startups/): Positioning, brand system, Webflow marketing site and launch motion for seed to Series A startups.
 - [Southern New Hampshire](https://brettgifford.com/new-hampshire/): Branding and web design for local businesses in Manchester, Nashua, Bedford and nearby towns.
 - [Start a project](https://brettgifford.com/contact/): Intake form. Replies within one business day.
 
