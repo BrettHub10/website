@@ -29,6 +29,12 @@ Brett takes a small number of outside projects each quarter for startups and sma
 - [Artwork](https://brettgifford.com/artwork/): His own paintings, works on paper, and digital art, 2015 to 2024, as published on Instagram (@bgiff1010).
 - [Showreel](https://brettgifford.com/showreel/): 2025 showreel of live action, 3D animation, motion graphics, and brand work.
 
+## Products he designed and built
+- [Intakely](https://brettgifford.com/portfolio/intakely/): Founder. AI intake and brief platform for creative teams; interviews stakeholders, checks requests against strategy, exports briefs to Notion, Asana or Slack. Brand, product design, site and launch films.
+- [Tradr0](https://brettgifford.com/portfolio/tradr0/): Founder. AI-powered crypto analysis and trading-signals platform (tradr0.com). Brand, product design and marketing site; launched on Product Hunt.
+- [Stackwell](https://brettgifford.com/portfolio/stackwell/): Founder. Platform for building, launching and scaling MicroSaaS products. Brand and product design.
+- [Itzmo](https://brettgifford.com/portfolio/itzmo/): Founder. AI storyboarding tool that turns a scene description into styled storyboard frames. Brand and product design.
+
 ## Selected work
 
 - [Paddle: Brand Films, Shows & Launches](https://brettgifford.com/portfolio/paddle/): Launch films, original shows, and the brand on screen as Art Director, Video Production, 2022 to 2025.

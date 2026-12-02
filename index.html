@@ -268,14 +268,32 @@ a {
   text-decoration:none;
 }
 a:hover { border-bottom-style:solid; }
+
+/* Home index: three short columns instead of a long list of rows */
+.index { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:4px 0 2px; }
+.index h2 { font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; font-weight:400; color:#555; margin:0 0 6px; padding-bottom:4px; border-bottom:1px dotted #444; }
+.index a { display:block; font-size:.74rem; text-transform:uppercase; line-height:1.25; padding:4px 0; color:#000; text-decoration:none; }
+.index a:hover { background:var(--highlight); }
+.index .hire h2 { color:#000; font-weight:700; }
+.index .hire a:last-child { margin-top:4px; padding:5px 6px; background:#000; color:#fff; text-align:center; }
+.index .hire a:last-child:hover { background:#222; color:var(--highlight); }
 </style>
 </head>
 
 <body>
 
-<video id="bgvideo" autoplay muted loop playsinline>
-  <source src="assets/showreel-bg.mp4" type="video/mp4">
-</video>
+<video id="bgvideo" muted loop playsinline poster="assets/showreel-poster.webp"></video>
+<script>
+  // The 4.6 MB background reel only loads on wider screens; phones keep the still poster.
+  (function () {
+    var v = document.getElementById("bgvideo");
+    var save = navigator.connection && navigator.connection.saveData;
+    if (!matchMedia("(min-width: 700px)").matches || save) return;
+    v.src = "assets/showreel-bg.mp4";
+    v.autoplay = true;
+    v.play().catch(function () {});
+  })();
+</script>
 
 <div class="scale-wrapper">
 <div class="receipt">
@@ -303,65 +321,34 @@ a:hover { border-bottom-style:solid; }
 
 <div class="line">
   Leading <span class="highlight-block"><a href="https://cloudcapital.co" target="_blank">Brand & Creative at Cloud Capital</a></span>.
-  Founder of <span class="highlight-block"><a href="https://intakely.app" target="_blank">Intakely</a></span>.
+  Founder of <span class="highlight-block"><a href="portfolio/intakely/">Intakely</a></span>.
   Former instructor at <span class="highlight-block"><a href="https://www.snhu.edu" target="_blank">SNHU</a></span>.
-  <img src="https://news.ycombinator.com/y18.svg" style="width:14px;height:14px;vertical-align:middle;margin:0 2px;"> applicant.
+  <img src="https://news.ycombinator.com/y18.svg" width="14" height="14" alt="Y Combinator" style="width:14px;height:14px;vertical-align:middle;margin:0 2px;"> applicant.
   Most importantly, father to my daughter, ❤️ Maya Gifford.
 </div>
 
   <div class="divider"></div>
 
-  <div class="meta" style="font-weight:700;">
-    Hire me <span>
-      <a href="services/">Brand, web, AI search</a>
-    </span>
-  </div>
-
-  <div class="reel">
-    Showreel 🎥
-    <span>
-      <a href="showreel/">Watch</a>
-    </span>
-  </div>
-
-  <div class="meta">
-    About <span>
+  <nav class="index" aria-label="Site">
+    <div class="col">
+      <h2>Work</h2>
+      <a href="portfolio/">Portfolio</a>
+      <a href="showreel/">Showreel</a>
+      <a href="artwork/">Artwork</a>
+    </div>
+    <div class="col">
+      <h2>About</h2>
       <a href="about/">Background</a>
-    </span>
-  </div>
-
-  <div class="meta">
-    Brand Systems <span>
       <a href="brand-systems/">How I work</a>
-    </span>
-  </div>
-
-  <div class="meta">
-    Writing <span>
-      <a href="writing/">Articles</a>
-    </span>
-  </div>
-
-  <div class="meta">
-    Portfolio <span>
-      <a href="portfolio/">Work</a>
-    </span>
-  </div>
-
-  <div class="meta">
-    Artwork <span>
-      <a href="artwork/">Paintings &amp; digital</a>
-    </span>
-  </div>
-
-  <div class="meta">
-    Start a project <span><a href="contact/">Intake form</a></span>
-  </div>
-
-  <div class="meta">
-    Contact <span><a href="mailto:brettmgifford@gmail.com">brettmgifford@gmail.com</a></span>
-  </div>
-
+      <a href="writing/">Writing</a>
+    </div>
+    <div class="col hire">
+      <h2>Hire me</h2>
+      <a href="services/">Services</a>
+      <a href="startups/">Startups</a>
+      <a href="contact/">Start a project</a>
+    </div>
+  </nav>
   <div class="social-row">
     <a class="social-icon" href="https://www.linkedin.com/in/brettmgifford/" target="_blank">in</a>
     <a class="social-icon" href="https://www.youtube.com/@brett.gifford" target="_blank">▶</a>
