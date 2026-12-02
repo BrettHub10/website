@@ -24,7 +24,7 @@
   var done = document.getElementById('form-done');
 
   // Preselect a service when linked as /contact/?service=geo etc.
-  var pre = { brand: 'Brand identity', web: 'Website', geo: 'AI search visibility', startup: 'Startup launch kit' };
+  var pre = { brand: 'Brand identity', web: 'Website', geo: 'AI search visibility', startup: 'Startup launch kit', system: 'AI brand system' };
   var want = new URLSearchParams(location.search).get('service');
   if (want && pre[want]) {
     var box = form.querySelector('input[name=service][value="' + pre[want] + '"]');

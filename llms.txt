@@ -16,6 +16,7 @@ Brett takes a small number of outside projects each quarter for startups and sma
 - [Brand identity design](https://brettgifford.com/services/brand-identity/): Logo, visual identity, voice and brand guidelines delivered as a working system. Fixed-scope, fixed-price projects.
 - [Website design and Webflow development](https://brettgifford.com/services/website-design/): Custom static or Webflow sites with SEO and AI search setup built in. Fixed-scope, fixed-price projects.
 - [AI search visibility and GEO](https://brettgifford.com/services/ai-search-visibility/): Generative engine optimization. A fixed-price audit of what ChatGPT, Perplexity, Gemini and Google AI Overviews say about a business versus competitors, then one-time fixes and optional monthly tracking.
+- [AI brand system](https://brettgifford.com/brand-systems/): The brand built as a working design system the team and its AI tools run on: one source for site, campaigns and production studios, kept human. Proven at Cloud Capital: 37 site pages and 30 production tools from a brand team of one.
 - [Startup launch kit](https://brettgifford.com/startups/): Positioning, brand system, Webflow marketing site and launch motion for seed to Series A startups.
 - [Southern New Hampshire](https://brettgifford.com/new-hampshire/): Branding and web design for local businesses in Manchester, Nashua, Bedford and nearby towns.
 - [Start a project](https://brettgifford.com/contact/): Intake form. Replies within one business day.

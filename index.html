@@ -277,6 +277,10 @@ a:hover { border-bottom-style:solid; }
 .index .hire h2 { color:#000; font-weight:700; }
 .home-cta { display:block; margin:10px 0 2px; padding:8px 10px; background:#000; color:#fff; text-align:center; text-transform:uppercase; letter-spacing:.12em; font-size:.74rem; font-weight:700; text-decoration:none; border:none; }
 .home-cta:hover { background:#222; color:var(--highlight); }
+
+/* Intro highlights wrap mid-phrase instead of jumping whole to the next line.
+   Inline boxes can't rotate, so these sit straight; the name keeps its tilt. */
+.line .highlight-block { display:inline; transform:none; -webkit-box-decoration-break:clone; box-decoration-break:clone; line-height:1.55; }
 </style>
 </head>
 
@@ -339,14 +343,14 @@ a:hover { border-bottom-style:solid; }
     <div class="col">
       <h2>About</h2>
       <a href="about/">Background</a>
-      <a href="brand-systems/">How I work</a>
       <a href="writing/">Writing</a>
+      <a href="mailto:brettmgifford@gmail.com">Email me</a>
     </div>
     <div class="col hire">
       <h2>Hire me</h2>
       <a href="services/">Services</a>
+      <a href="brand-systems/">Brand systems</a>
       <a href="startups/">Startups</a>
-      <a href="new-hampshire/">Southern NH</a>
     </div>
   </nav>
   <a class="home-cta cta" href="contact/">Start a project &rarr;</a>
