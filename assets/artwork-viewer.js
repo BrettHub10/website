@@ -52,9 +52,11 @@
     });
     caption.textContent = d.caption || '';
     links.textContent = '';
-    var a = el('a', { href: d.ig, target: '_blank', rel: 'noopener' });
-    a.textContent = d.igvideo ? 'Watch on Instagram' : 'View on Instagram';
-    links.appendChild(a);
+    if (d.ig) {
+      var a = el('a', { href: d.ig, target: '_blank', rel: 'noopener' });
+      a.textContent = d.igvideo ? 'Watch on Instagram' : 'View on Instagram';
+      links.appendChild(a);
+    }
     if (location.hash !== '#' + cards[current].id) history.replaceState(null, '', '#' + cards[current].id);
   }
 

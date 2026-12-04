@@ -135,6 +135,8 @@ a.art, a.art:hover { display:block; border-bottom:none; }
   color:#333;
 }
 .viewer-caption {
+  white-space:pre-line;
+  overflow-wrap:anywhere;
   font-size:.86rem;
   line-height:1.6;
   margin-top:14px;
